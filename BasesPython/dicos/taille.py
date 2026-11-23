@@ -5,4 +5,4 @@ for key, value in taille_pokemons.items():
     if value > maxi:
         maxi = value
         po = key
-print(f"Le pokemon le plus grand est {po} avec {maxi}")
+print(f"Le pokemon le plus grand est {po} avec {maxi}cm")
