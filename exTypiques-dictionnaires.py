@@ -64,6 +64,7 @@ def Lieu(c,dico=positions):
 print(Lieu((37.02311, -8.9966)))
 
 
+
 ###Exercice 2
 
 #Une base de données de livres disponible dans une petite bibliothèque est la suivante :
@@ -76,4 +77,6 @@ LivresBD = {'Les miserables':('Victor Hugo', 5),'Le dernier des Mohicans' :('Jam
 #1) Définir une fonction "recherche" qui prend en paramètre une base de livres du modèle précédent et un titre de livre, et retourne True si le livre est présent dans cette base et False sinon. Tester sa fonction sur le dictionnaire LivresBD
 #2) Définir une fonction "dispo" qui, étant donne une base de livres ..., retourne l'ensemble des livres empruntables. Tester sa fonction sur le dictionnaire LivresBD
 #3) Définir une fonction livres_de qui, etant donne un nom d'auteur et une base de Livres ..., retourne l'ensemble des titres de livres ecrits par cet auteur.Tester sa fonction sur le dictionnaire LivresBD
-
+def livres(dico):
+    return list(dico.keys())
+print(livres(LivresBD))
