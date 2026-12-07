@@ -19,3 +19,18 @@ print(caractere_majoritaire(dico))
 def chiffre_lettre(l, cle):
     return (chr(ord(l.upper())+cle))
 print(chiffre_lettre("f",5))
+def chiffre_cesar(message, cle):
+    mess = ""
+    for lettre in message:
+
+        mess + chiffre_lettre(lettre,cle)
+        
+# print(chiffre_cesar("Bonjour",3))
+def dechiffre_cesar(message_chiffre, cle):
+    mess = ""
+    for lettre in message_chiffre:
+        mess + chiffre_lettre(lettre,-cle)
+# print(dechiffre_cesar("Bonjour",3))
+chifremment = chiffre_cesar(BONJOUR,3)
+print(chifremment)
+print(dechiffre_cesar(chifremment,3))
