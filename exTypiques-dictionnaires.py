@@ -80,3 +80,19 @@ LivresBD = {'Les miserables':('Victor Hugo', 5),'Le dernier des Mohicans' :('Jam
 def livres(dico):
     return list(dico.keys())
 print(livres(LivresBD))
+def recherche(bb,titre):
+    if titre in bb.keys():
+        return True
+    else:
+        return False
+print(recherche(LivresBD,"Les miserables"))
+def dispo(livres):
+    dispo = {}
+    for livre,infos in livres.items():
+        exemplaires = infos[1]
+        if exemplaires:
+            dispo[livre] = exemplaires
+    return dispo
+print(dispo(LivresBD))
+            
+    
