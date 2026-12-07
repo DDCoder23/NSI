@@ -16,4 +16,6 @@ def caractere_majoritaire(dico):
             cara = lettre[0]
     return cara
 print(caractere_majoritaire(dico))
-    
+def chiffre_lettre(l, cle):
+    return (chr(ord(l.upper())+cle))
+print(chiffre_lettre("f",5))
