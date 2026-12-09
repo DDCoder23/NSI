@@ -3,6 +3,8 @@ C'est le dépot pour le cours de NSI <br>
 Pour utiliser le cours et/ou les feuilles d'exercices veuillez les télécharger.<br>
 Ce dépôt est uniquement à but pédagogique.<br>
 ----	
+# **Si vous souhaitez configurer VS CODE sur les PC du lycée, je vous conseille de consulter le site de M. PERRAUD et de M. FAURY "L'informatique c'est fantastique ": https://info.blaisepascal.fr/visual-studio-code/**
+#**Si vous souhaitez l'installer sur votre clé USB, adressez-vous à Morgan ou à Cyril.**
 ## Sites gratuits pour apprendre Python
 
 | N° | Site | Lien | Profil / méthode d'apprentissage | Langue | Gratuité |
@@ -47,7 +49,6 @@ Ce dépôt est uniquement à but pédagogique.<br>
 - **Automatisation de tâches :** Automate the Boring Stuff with Python. <br>
 - **Programmation sans installation :** Google Colab ou Programiz. <br>
 - **Apprentissage sur téléphone :** Sololearn ou Mimo.
-------
 **Conseil :** commencer par un cours principal, pratiquer régulièrement sur une deuxième plateforme et créer de petits projets personnels. Vous pouvez également contribuer au jeu [**The-last-signal**](https://github.com/The-last-signal-project/The-last-signal-) que je suis en train de développer.
 
 **Remarque : les plateformes freemium peuvent réserver certaines fonctionnalités aux abonnements payants. Vérifier les conditions d'accès avant de commencer.** <br>
