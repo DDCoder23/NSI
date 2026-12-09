@@ -3,8 +3,8 @@ C'est le dépot pour le cours de NSI <br>
 Pour utiliser le cours et/ou les feuilles d'exercices veuillez les télécharger.<br>
 Ce dépôt est uniquement à but pédagogique.<br>
 ----	
-# **Si vous souhaitez configurer VS CODE sur les PC du lycée, je vous conseille de consulter le site de M. PERRAUD et de M. FAURY "L'informatique c'est fantastique ": https://info.blaisepascal.fr/visual-studio-code/**
-#**Si vous souhaitez l'installer sur votre clé USB, adressez-vous à Morgan ou à Cyril.**
+# **Si vous souhaitez configurer VS CODE sur les PC du lycée, je vous conseille de consulter le site de M. PERRAUD et de M. FAURY "L'informatique c'est fantastique ": https://info.blaisepascal.fr/visual-studio-code/ . Si vous souhaitez l'installer sur votre clé USB, adressez-vous à Morgan ou à Cyril.**
+
 ## Sites gratuits pour apprendre Python
 
 | N° | Site | Lien | Profil / méthode d'apprentissage | Langue | Gratuité |
