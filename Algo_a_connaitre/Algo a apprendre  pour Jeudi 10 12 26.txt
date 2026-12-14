@@ -1,0 +1,60 @@
+###Exercice 0:
+#On donne le dictionnaire "ListeCourse" qui associe un article Ã  son prix et sa quantitÃ© dans la liste de course.
+
+#0) Ã©crire une fonction "EstDansLaListe"prenant en paramÃ¨tre un article de la liste et le dictionnaire "ListeCourse" et qui renvoie True si l'article est dans la liste et False sinon.
+#Par exemple: L'instruction EstDansLaListe("chocolat",ListeCourse) renvoie: True
+
+#1) Ã©crire une fonction "AfficheArticle" prenant en paramÃ¨tre un article de la liste et le dictionnaire "ListeCourse" et qui affiche une phrase indiquant le prix et la quantitÃ© d'article.
+# Par exemple: L'instruction afficheArticle("chocolat",ListeCourse) renvoie: il y a 3 articles chocolat au prix de 2.36 euros dans la liste
+
+#2) Ã©crire une fonction "SupprimeArticle" prenant en paramÃ¨tre un nom d'article et le dictionnaire "ListeCourse" et qui supprime cet article de la liste et renvoie la liste de course.
+# Par exemple: L'instruction SupprimeArticle("chocolat",ListeCourse) renvoie: {'savon': [0.56, 2], 'dentifrice': [1.78, 1]}
+#L'instruction SupprimeArticle("beer",ListeCourse) renvoie: L'article n'est pas dans la liste
+
+#3) Ã©crire une fonction "AjouteArticle" prenant en paramÃ¨tre un nom d'article du type string,son prix, sa quantitÃ© et le dictionnaire "ListeCourse" et qui ajoute cet article Ã  la liste en renvoyant son nom son prix et sa quantitÃ©.
+# Par exemple: L'instruction AjoutArticle("beer",1.2,12,ListeCourse) renvoie: il y a 12 articles beer au prix de 1.2 euros dans la liste
+
+#4) Ã©crire une fonction "ModifieQuantiteArticle" prenant en paramÃ¨tre un nom d'article du type string, la quantitÃ© Ã  ajouter ou Ã  enlever et le dictionnaire "ListeCourse" et qui renvoie son nom son prix et sa quantitÃ©.
+# Par exemple: L'instruction ModifieQuantiteArticle("chocolat",2,ListeCourse) renvoie: il y a 5 articles chocolat au prix de 2.36 euros dans la liste
+#L'instruction ModifieQuantiteArticle("brosse",2,ListeCourse) renvoie: L'article n'est  pas dans la liste
+
+
+ListeCourse = {"chocolat":[2.36,3],"savon":[0.56,2],"dentifrice":[1.78,1]}
+
+def EstDansLaListe(article,liste):
+    if article in liste:
+        return True
+    else:
+        return False
+
+def AfficheArticle(article,liste):
+    if EstDansLaListe(article,liste):
+        print(f"il y a {liste[article][1]} articles {article} au prix de {liste[article][0]} euros dans la liste")
+    else:
+        print("L'article n'est pas dans la liste")
+
+def AfficheListeCourse(liste):
+    for (article, val) in liste.items():
+        print(article, ", prix: ", val[0], ", quantitÃ©:", val[1])
+
+def  SupprimeArticle(article,liste):
+    if EstDansLaListe(article,liste):
+        del liste[article]
+        print(liste)
+    else:
+        print("L'article n'est pas dans la liste")
+
+def AjoutArticle(article,prix,quantite,liste):
+    if not(EstDansLaListe(article,liste)):
+        liste[article]=[prix,quantite]
+        AfficheArticle(article,liste)
+    else:
+       print("article dÃ©jÃ  dans la liste")
+
+def ModifieQuantiteArticle(article,quantite,liste):
+    if EstDansLaListe(article,liste):
+        if liste[article][1]+quantite>=0:
+            liste[article][1]+=quantite
+        AfficheArticle(article,liste)
+    else:
+       print("L'article n'est  pas dans la liste")
