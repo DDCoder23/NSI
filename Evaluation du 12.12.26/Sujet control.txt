@@ -1,0 +1,4 @@
+Booléens
+Architecture d'un ordinateur
+Langage assembleur
+Python: dictionnaires et listes, algo de parcours, calcul de max de moyenne.
