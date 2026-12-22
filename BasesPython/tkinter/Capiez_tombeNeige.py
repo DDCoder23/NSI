@@ -22,6 +22,18 @@ for _ in range(15):
     y = r.randint(10,200)
     d = 8
     flocon = {"X":x,"Y":y,"image": Fond.create_oval(x,y,x+d,y+d,fill="white")}
+def action(evt):
+    global perso
+    T = evt.keysym.upper()
+    if T == "RIGHT":
+        if perso["X"] < 400-lp:
+            perso["X"] += 20
+            Fond.coords(perso["image"],perso["X"],perso["Y"])
+    if T == "LEFT":
+        if perso["X"] > 0:
+            perso["X"] -= 20
+            Fond.coords(perso["image"],perso["X"],perso["Y"])
+fenetre.bind_all("<KeyPress>",action)
 Fond.place(x=0,y=0)
 
 fenetre.mainloop()
